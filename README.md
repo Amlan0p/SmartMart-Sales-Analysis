@@ -62,55 +62,53 @@ Computed from **`15,075` raw rows → `14,970` cleaned orders** (`75` duplicates
 
 Works with SmartMart demo data, uploaded `.csv`/`.xlsx`/`.xls` files, or manually entered rows — featuring confidence-based schema detection, interactive data cleaning, Plotly visuals, and in-memory exports.
 
-<table>
-  <tr>
-    <td width="50%">
-      <img src="docs/assets/streamlit/data_preparation.png" alt="Streamlit Data Preparation" />
-      <p align="center"><strong>Data Preparation</strong> — Quality scoring, missing/duplicate checks & undoable cleaning</p>
-    </td>
-    <td width="50%">
-      <img src="docs/assets/streamlit/exploratory_analysis.png" alt="Streamlit Exploratory Analysis" />
-      <p align="center"><strong>Exploratory Analysis</strong> — Interactive Plotly distributions & slice filters</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <img src="docs/assets/streamlit/business_intelligence.png" alt="Streamlit Business Intelligence" />
-      <p align="center"><strong>Business Intelligence</strong> — Pareto/ABC, RFM segments & YoY trends</p>
-    </td>
-    <td width="50%">
-      <img src="docs/assets/streamlit/data_management.png" alt="Streamlit Data Management" />
-      <p align="center"><strong>Data Management</strong> — Add rows, upload datasets, inspect & remap schema</p>
-    </td>
-  </tr>
-</table>
+#### Data Preparation
+<img src="docs/assets/streamlit/data_preparation.png" alt="Streamlit Data Preparation" width="100%" />
+<p align="center"><em>Quality scoring, missing/duplicate/outlier checks, cleaning transforms &amp; undoable before/after comparison.</em></p>
+
+<br />
+
+#### Exploratory Analysis
+<img src="docs/assets/streamlit/exploratory_analysis.png" alt="Streamlit Exploratory Analysis" width="100%" />
+<p align="center"><em>Interactive Plotly distributions, trends &amp; global slice filters.</em></p>
+
+<br />
+
+#### Business Intelligence
+<img src="docs/assets/streamlit/business_intelligence.png" alt="Streamlit Business Intelligence" width="100%" />
+<p align="center"><em>Pareto/ABC product classification, RFM customer segments &amp; YoY trends.</em></p>
+
+<br />
+
+#### Data Management
+<img src="docs/assets/streamlit/data_management.png" alt="Streamlit Data Management" width="100%" />
+<p align="center"><em>Add rows manually, upload CSV/Excel datasets, inspect rows &amp; remap detected columns.</em></p>
+
+---
 
 ### 2. Power BI Desktop Dashboard (`SmartMart_Sales_Dashboard_Final.pbix`)
 
 1920×1080 4-page dashboard with **5 synced slicers** (`Date`, `Region`, `Category`, `Product`, `Payment_Mode`) and **46 DAX measures** reconciled against Python.
 
-<table>
-  <tr>
-    <td width="50%">
-      <img src="powerbi/screenshots/01_Executive_Overview.png" alt="Power BI Executive Overview" />
-      <p align="center"><strong>Executive Overview</strong></p>
-    </td>
-    <td width="50%">
-      <img src="powerbi/screenshots/02_Product_Performance.png" alt="Power BI Product Performance" />
-      <p align="center"><strong>Product Performance</strong></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <img src="powerbi/screenshots/03_Regional_Performance.png" alt="Power BI Regional Performance" />
-      <p align="center"><strong>Regional Performance</strong></p>
-    </td>
-    <td width="50%">
-      <img src="powerbi/screenshots/04_Customer_Payment.png" alt="Power BI Customer and Payment" />
-      <p align="center"><strong>Customer & Payment</strong></p>
-    </td>
-  </tr>
-</table>
+#### Executive Overview
+<img src="powerbi/screenshots/01_Executive_Overview.png" alt="Power BI Executive Overview" width="100%" />
+
+<br />
+
+#### Product Performance
+<img src="powerbi/screenshots/02_Product_Performance.png" alt="Power BI Product Performance" width="100%" />
+
+<br />
+
+#### Regional Performance
+<img src="powerbi/screenshots/03_Regional_Performance.png" alt="Power BI Regional Performance" width="100%" />
+
+<br />
+
+#### Customer & Payment
+<img src="powerbi/screenshots/04_Customer_Payment.png" alt="Power BI Customer and Payment" width="100%" />
+
+---
 
 ### 3. Automated Python Executive Dashboard & Charts
 
@@ -133,14 +131,17 @@ flowchart LR
 ```
 
 <details>
-<summary><strong>View Star Schema & Data Pipeline Diagrams</strong></summary>
+<summary><strong>View Architecture Overview &amp; Star Schema Diagrams</strong></summary>
 <br />
-<table>
-  <tr>
-    <td width="50%"><img src="docs/assets/diagrams/architecture_overview.png" alt="Architecture Overview" /></td>
-    <td width="50%"><img src="docs/assets/diagrams/star_schema.png" alt="Power BI Star Schema" /></td>
-  </tr>
-</table>
+
+#### System Architecture Overview
+<img src="docs/assets/diagrams/architecture_overview.png" alt="Architecture Overview" width="100%" />
+
+<br />
+
+#### Power BI Star Schema
+<img src="docs/assets/diagrams/star_schema.png" alt="Power BI Star Schema" width="100%" />
+
 </details>
 
 ---
