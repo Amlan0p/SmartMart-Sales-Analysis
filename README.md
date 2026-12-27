@@ -237,9 +237,8 @@ SmartMart-Sales-Analysis/
 
 ## Author
 
-Built by **Amlan Kar** (Team A · Cronus Consultants) — B.Tech CSE Student, Narula Institute of Technology
+Built by **Amlan Kar** — B.Tech CSE Student, Narula Institute of Technology
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-amlan0p.github.io-6D28D9?style=flat-square&logo=googlechrome&logoColor=white)](https://amlan0p.github.io/Portfolio/)
 [![GitHub](https://img.shields.io/badge/GitHub-Amlan0p-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Amlan0p)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Amlan_Kar-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amlan-kar-961b7b43b)
 [![Email](https://img.shields.io/badge/Email-amlankar00%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:amlankar00@gmail.com)
